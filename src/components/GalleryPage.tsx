@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { useLanguage } from './LanguageContext';
 import { Button } from './ui/button';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import { Camera, Star, Heart, Sparkles } from 'lucide-react';
 
 export function GalleryPage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [activeFilter, setActiveFilter] = useState('all');
 
   const filters = [
@@ -108,34 +109,25 @@ export function GalleryPage() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-green-600/30 via-blue-600/40 to-purple-600/30 backdrop-blur-[1px]"></div>
         
-        {/* Enhanced floating elements */}
+        {/* Simplified floating elements */}
         <div className="absolute top-20 left-10 animate-bounce">
           <Camera className="w-8 h-8 text-yellow-400 drop-shadow-lg" />
         </div>
         <div className="absolute top-32 right-16 animate-pulse">
           <Star className="w-6 h-6 text-green-300 drop-shadow-lg" />
         </div>
-        <div className="absolute bottom-32 left-20 animate-bounce delay-1000">
+        <div className="absolute bottom-32 left-20 animate-bounce">
           <Heart className="w-8 h-8 text-red-400 drop-shadow-lg" />
         </div>
-        <div className="absolute top-1/2 right-1/4 animate-ping">
+        <div className="absolute top-1/2 right-1/4 animate-pulse">
           <Sparkles className="w-6 h-6 text-yellow-300 drop-shadow-lg" />
-        </div>
-        <div className="absolute top-1/3 left-1/3 animate-bounce delay-700">
-          <div className="w-6 h-6 bg-purple-400 rounded-full opacity-60"></div>
-        </div>
-        <div className="absolute bottom-1/4 right-1/3 animate-pulse delay-500">
-          <div className="w-4 h-4 bg-red-400 rounded-full opacity-80"></div>
-        </div>
-        <div className="absolute top-2/3 left-1/4 animate-spin duration-[4000ms]">
-          <div className="w-8 h-8 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full opacity-40"></div>
         </div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl lg:text-7xl font-bold mb-6 drop-shadow-2xl animate-in slide-in-from-bottom-8 duration-1000">
+          <h1 className="text-4xl lg:text-7xl font-bold mb-6 drop-shadow-2xl">
             📸 {t('gallery')} 📸
           </h1>
-          <p className="text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed drop-shadow-lg animate-in slide-in-from-bottom-6 duration-1000 delay-300">
+          <p className="text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed drop-shadow-lg">
             {language === 'en' 
               ? 'Capturing moments of learning, growth, and joy at KHMS ✨'
               : 'Immortaliser les moments d\'apprentissage, de croissance et de joie à KHMS ✨'

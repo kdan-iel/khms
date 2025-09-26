@@ -100,21 +100,15 @@ export function ContactPage() {
     <div className="min-h-screen py-16">
       {/* Hero Section */}
       <section className="relative h-[70vh] flex items-center justify-center text-white overflow-hidden">
-        {/* Floating elements */}
-        <div className="absolute top-20 left-10 animate-bounce z-20">
-          <div className="w-8 h-8 bg-yellow-400 rounded-full opacity-60 animate-pulse"></div>
+        {/* Simplified floating elements */}
+        <div className="absolute top-20 left-10 animate-bounce">
+          <div className="w-8 h-8 bg-yellow-400 rounded-full opacity-60"></div>
         </div>
-        <div className="absolute top-32 right-16 animate-pulse z-20">
+        <div className="absolute top-32 right-16 animate-pulse">
           <div className="w-6 h-6 bg-red-400 rounded-full opacity-80"></div>
         </div>
-        <div className="absolute bottom-32 left-20 animate-bounce delay-1000 z-20">
+        <div className="absolute bottom-32 left-20 animate-bounce">
           <div className="w-10 h-10 bg-green-400 rounded-full opacity-50"></div>
-        </div>
-        <div className="absolute top-1/2 right-1/4 animate-ping z-20">
-          <div className="w-4 h-4 bg-blue-400 rounded-full opacity-60"></div>
-        </div>
-        <div className="absolute bottom-1/3 left-1/3 animate-spin duration-[3000ms] z-20">
-          <div className="w-6 h-6 bg-purple-400 rounded-full opacity-40"></div>
         </div>
         
         <div 
@@ -125,16 +119,16 @@ export function ContactPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-green-900/80 via-green-800/70 to-green-700/80" />
         <div className="relative z-10 text-center max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-5xl lg:text-6xl font-bold mb-6 text-shadow-lg animate-in slide-in-from-bottom-8 duration-1000">
+          <h1 className="text-5xl lg:text-6xl font-bold mb-6 text-shadow-lg">
             📞 {language === 'en' ? 'Contact Us' : 'Contactez-Nous'} 📞
           </h1>
-          <p className="text-xl lg:text-2xl mb-8 text-green-100 animate-in slide-in-from-bottom-6 duration-1000 delay-300">
+          <p className="text-xl lg:text-2xl mb-8 text-green-100">
             {language === 'en' 
               ? 'We\'d love to hear from you! Reach out to us for any inquiries about admissions, academics, or general information!'
               : 'Nous aimerions avoir de vos nouvelles ! Contactez-nous pour toute demande concernant les admissions, les études ou des informations générales!'
             }
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-in slide-in-from-bottom-4 duration-1000 delay-500">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <div className="bg-white/20 backdrop-blur-sm rounded-lg px-6 py-3 transform hover:scale-105 transition-all duration-300">
               <p className="text-green-100 font-semibold">
                 📱 {language === 'en' ? '+228 22 61 00 00' : '+228 22 61 00 00'}

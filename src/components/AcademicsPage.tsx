@@ -68,37 +68,25 @@ export function AcademicsPage() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-green-600/30 via-blue-600/40 to-purple-600/30 backdrop-blur-[1px]"></div>
         
-        {/* Enhanced floating elements */}
+        {/* Simplified floating elements */}
         <div className="absolute top-20 left-10 animate-bounce">
           <BookOpen className="w-8 h-8 text-yellow-400 drop-shadow-lg" />
         </div>
         <div className="absolute top-32 right-16 animate-pulse">
           <Computer className="w-6 h-6 text-green-300 drop-shadow-lg" />
         </div>
-        <div className="absolute bottom-32 left-20 animate-bounce delay-1000">
+        <div className="absolute bottom-32 left-20 animate-bounce">
           <Globe className="w-8 h-8 text-blue-400 drop-shadow-lg" />
-        </div>
-        <div className="absolute top-1/2 left-1/4 animate-ping">
-          <div className="w-4 h-4 bg-yellow-400 rounded-full opacity-60"></div>
-        </div>
-        <div className="absolute bottom-1/4 right-1/3 animate-pulse delay-500">
-          <div className="w-6 h-6 bg-red-400 rounded-full opacity-40"></div>
-        </div>
-        <div className="absolute top-1/3 right-1/4 animate-bounce delay-700">
-          <Star className="w-6 h-6 text-purple-400 drop-shadow-lg" />
-        </div>
-        <div className="absolute bottom-1/3 left-1/3 animate-spin duration-[3000ms]">
-          <div className="w-8 h-8 bg-gradient-to-r from-green-400 to-blue-400 rounded-full opacity-30"></div>
         </div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl lg:text-7xl font-bold mb-6 drop-shadow-2xl animate-in slide-in-from-bottom-8 duration-1000">
+          <h1 className="text-4xl lg:text-7xl font-bold mb-6 drop-shadow-2xl">
             📚 {t('academics')} 📚
           </h1>
-          <p className="text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed mb-8 drop-shadow-lg animate-in slide-in-from-bottom-6 duration-1000 delay-300">
+          <p className="text-xl lg:text-2xl max-w-3xl mx-auto leading-relaxed mb-8 drop-shadow-lg">
             Nurturing Young Minds with Excellence, Faith, and Innovation! 🌟
           </p>
-          <div className="bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 text-white px-8 py-3 rounded-full inline-block shadow-2xl transform hover:scale-105 transition-all duration-300 animate-pulse animate-in slide-in-from-bottom-4 duration-1000 delay-500">
+          <div className="bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 text-white px-8 py-3 rounded-full inline-block shadow-2xl transform hover:scale-105 transition-all duration-300">
             <span className="font-bold text-lg">🎯 Building Tomorrow's Leaders Today 🎯</span>
           </div>
         </div>
